@@ -1,0 +1,9 @@
+.env
+doom.txt
+doom_clean.txt
+vocab.json
+doom_model.pt
+venv/
+__pycache__/
+*.pyc
+.DS_Store
